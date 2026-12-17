@@ -1,0 +1,39 @@
+{
+  "name": "@payc/cli",
+  "version": "0.1.1",
+  "type": "module",
+  "bin": {
+    "payc": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@payc/sdk": "0.1.1"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "npm run build && node --test cli.test.mjs",
+    "prepack": "npm run build"
+  },
+  "author": {
+    "email": "eprieto@payc.cl"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "description": "Cliente de terminal para la API de pagos PayC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/payc-cloud/cli.git"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "22.20.8"
+  }
+}
